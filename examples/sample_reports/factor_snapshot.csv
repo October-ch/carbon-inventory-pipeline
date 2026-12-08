@@ -1,0 +1,23 @@
+﻿run_id,factor_id,gas,version,ef_value,ef_unit,activity_unit,status,source_doc
+run-64d1e9f13a7c,EF-AIR,CO2e,,,kgCO2e/pkm,pkm,pending,
+run-64d1e9f13a7c,EF-DSL-MOB,CH4,113年2月5日公告,3.9,kg/TJ,TJ,verified,環部授氣字第1139101231號「溫室氣體排放係數」附表一
+run-64d1e9f13a7c,EF-DSL-MOB,CO2,113年2月5日公告,74100,kg/TJ,TJ,verified,環部授氣字第1139101231號「溫室氣體排放係數」附表一
+run-64d1e9f13a7c,EF-DSL-MOB,N2O,113年2月5日公告,3.9,kg/TJ,TJ,verified,環部授氣字第1139101231號「溫室氣體排放係數」附表一
+run-64d1e9f13a7c,EF-DSL-STAT,CH4,113年2月5日公告,3,kg/TJ,TJ,verified,環部授氣字第1139101231號「溫室氣體排放係數」附表一
+run-64d1e9f13a7c,EF-DSL-STAT,CO2,113年2月5日公告,74100,kg/TJ,TJ,verified,環部授氣字第1139101231號「溫室氣體排放係數」附表一
+run-64d1e9f13a7c,EF-DSL-STAT,N2O,113年2月5日公告,0.6,kg/TJ,TJ,verified,環部授氣字第1139101231號「溫室氣體排放係數」附表一
+run-64d1e9f13a7c,EF-ELE-114,CO2e,114年度,0.466,kgCO2e/kWh,kWh,pending,114年度產業電力排碳係數
+run-64d1e9f13a7c,EF-GSL-MOB,CH4,113年2月5日公告,3.8,kg/TJ,TJ,assumption,環部授氣字第1139101231號「溫室氣體排放係數」附表一
+run-64d1e9f13a7c,EF-GSL-MOB,CO2,113年2月5日公告,69300,kg/TJ,TJ,verified,環部授氣字第1139101231號「溫室氣體排放係數」附表一
+run-64d1e9f13a7c,EF-GSL-MOB,N2O,113年2月5日公告,5.7,kg/TJ,TJ,assumption,環部授氣字第1139101231號「溫室氣體排放係數」附表一
+run-64d1e9f13a7c,EF-GSL-MOB-OXC,CH4,113年2月5日公告,25,kg/TJ,TJ,verified,環部授氣字第1139101231號「溫室氣體排放係數」附表一
+run-64d1e9f13a7c,EF-GSL-MOB-OXC,CO2,113年2月5日公告,69300,kg/TJ,TJ,verified,環部授氣字第1139101231號「溫室氣體排放係數」附表一
+run-64d1e9f13a7c,EF-GSL-MOB-OXC,N2O,113年2月5日公告,8.0,kg/TJ,TJ,verified,環部授氣字第1139101231號「溫室氣體排放係數」附表一
+run-64d1e9f13a7c,EF-GSL-MOB-UNC,CH4,113年2月5日公告,33,kg/TJ,TJ,verified,環部授氣字第1139101231號「溫室氣體排放係數」附表一
+run-64d1e9f13a7c,EF-GSL-MOB-UNC,CO2,113年2月5日公告,69300,kg/TJ,TJ,verified,環部授氣字第1139101231號「溫室氣體排放係數」附表一
+run-64d1e9f13a7c,EF-GSL-MOB-UNC,N2O,113年2月5日公告,3.2,kg/TJ,TJ,verified,環部授氣字第1139101231號「溫室氣體排放係數」附表一
+run-64d1e9f13a7c,EF-GSL-STAT,CH4,113年2月5日公告,3,kg/TJ,TJ,verified,環部授氣字第1139101231號「溫室氣體排放係數」附表一
+run-64d1e9f13a7c,EF-GSL-STAT,CO2,113年2月5日公告,69300,kg/TJ,TJ,verified,環部授氣字第1139101231號「溫室氣體排放係數」附表一
+run-64d1e9f13a7c,EF-GSL-STAT,N2O,113年2月5日公告,0.6,kg/TJ,TJ,verified,環部授氣字第1139101231號「溫室氣體排放係數」附表一
+run-64d1e9f13a7c,EF-HSR,CO2e,2018年公告,0.034,kgCO2e/pkm,pkm,assumption,產品碳足跡資訊網－碳足跡排放係數資料庫
+run-64d1e9f13a7c,EF-R410A,CO2e,113年2月5日公告,1923.5,kgCO2e/kg,kg,assumption,環部授氣字第1139101231號附表四（IPCC AR5）推導

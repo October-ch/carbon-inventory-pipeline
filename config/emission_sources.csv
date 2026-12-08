@@ -1,0 +1,15 @@
+source_id,site_code,category,item,scope,source_type,factor_id,expected_frequency,status,note
+S01,TPE,用電,外購電力,2,purchased_electricity,EF-ELE-114,monthly,assumption,
+S02,TYN,用電,外購電力,2,purchased_electricity,EF-ELE-114,monthly,assumption,
+S03,TXG,用電,外購電力,2,purchased_electricity,EF-ELE-114,monthly,assumption,
+S04,KHH,用電,外購電力,2,purchased_electricity,EF-ELE-114,monthly,assumption,
+S05,TYN,燃料,柴油,1,stationary,EF-DSL-STAT,monthly,assumption,桃園廠柴油假設為固定源（如發電機、鍋爐）
+S06,TXG,燃料,柴油,1,mobile,EF-DSL-MOB,monthly,assumption,台中倉儲柴油假設為移動源（如堆高機、貨車）
+S07,TPE,燃料,汽油,1,mobile,EF-GSL-MOB,monthly,assumption,公務車
+S08,KHH,燃料,汽油,1,mobile,EF-GSL-MOB,monthly,assumption,公務車
+S09,TPE,冷媒,R-410A,1,fugitive,EF-R410A,event,assumption,有補充紀錄的據點；補充量視為逸散量
+S10,TYN,冷媒,R-410A,1,fugitive,EF-R410A,event,assumption,有補充紀錄的據點；補充量視為逸散量
+S11,TXG,冷媒,R-410A,1,fugitive,EF-R410A,event,assumption,有補充紀錄的據點；補充量視為逸散量
+S12,KHH,冷媒,R-410A,1,fugitive,EF-R410A,event,assumption,有補充紀錄的據點；補充量視為逸散量
+S13,TPE,差旅,高鐵,3,business_travel,EF-HSR,monthly,assumption,
+S14,TPE,差旅,飛機,3,business_travel,EF-AIR,event,assumption,

@@ -1,0 +1,3 @@
+item,fuel,status,note
+汽油,車用汽油,verified,原始資料寫「汽油」，對應係數表與熱值表的「車用汽油」（依任務規格 5.1）
+柴油,柴油,verified,

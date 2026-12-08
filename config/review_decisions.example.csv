@@ -1,0 +1,4 @@
+decision_id,record_id,error_type,decision,corrected_quantity,corrected_unit,reason,reviewer,decided_at
+DEC-001,R0115,duplicate,accept_exclusion,,,示範用：核對原始憑證確認與 R0097 為重複登錄，接受排除,盤查管理員,2025-12-11
+DEC-002,R0013,unit_magnitude_suspect,correct,32.296,MWh,示範用：核對台電電費單確認原始填報誤將 MWh 寫為 kWh，依原數值改以 MWh 換算,盤查管理員,2025-12-11
+DEC-003,R0061,outlier,reinstate,,,示範用：確認當月公務車專案長途出勤加油單據屬實，恢復入帳,盤查管理員,2025-12-11

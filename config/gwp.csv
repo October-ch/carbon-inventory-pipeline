@@ -1,0 +1,7 @@
+gas,gwp,source,status,note
+CO2,1,環境部 環部授氣字第1139101231號 附表四（IPCC AR5）,verified,
+CH4,28,環境部 環部授氣字第1139101231號 附表四（IPCC AR5）,verified,非化石來源甲烷；本管線燃料燃燒不使用此值
+CH4_fossil,30,環境部 環部授氣字第1139101231號 附表四（IPCC AR5）註 1,assumption,石化甲烷（註 1：適用於化石燃料排放之甲烷）；燃料燃燒 CH4 採此值屬判斷
+N2O,265,環境部 環部授氣字第1139101231號 附表四（IPCC AR5）,verified,
+HFC-32,677,環境部 環部授氣字第1139101231號 附表四（IPCC AR5）,verified,用於推導 R-410A
+HFC-125,3170,環境部 環部授氣字第1139101231號 附表四（IPCC AR5）,verified,用於推導 R-410A

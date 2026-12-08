@@ -1,0 +1,32 @@
+﻿record_id,error_type,description
+R0001,negative_value,數量為負值
+R0006,date_format,日期格式 dot
+R0009,date_format,日期格式 roc
+R0010,site_name_variant,據點寫成 Taichung WH
+R0012,unit_mwh_convertible,單位為 MWh，需換算為 kWh
+R0013,unit_magnitude_suspect,單位寫 kWh 但數量級像 MWh
+R0021,site_name_variant,據點寫成 Taipei HQ
+R0027,unit_magnitude_suspect,單位寫 kWh 但數量級像 MWh
+R0027,date_format,日期格式 slash
+R0031,date_format,日期格式 slash
+R0032,site_name_variant,據點寫成 桃園工廠
+R0038,unit_mwh_convertible,單位為 MWh，需換算為 kWh
+R0040,site_name_variant,據點寫成 高雄辦事處
+R0042,unit_mwh_convertible,單位為 MWh，需換算為 kWh
+R0042,site_name_variant,據點寫成 Kaohsiung Office
+R0043,date_format,日期格式 roc
+R0049,site_name_variant,據點寫成 Taichung WH
+R0052,date_format,日期格式 slash
+R0055,site_name_variant,據點寫成 Taichung WH
+R0061,outlier,數量約為正常值 50 倍
+R0062,missing_value,數量空白
+R0076,outlier,數量約為正常值 50 倍
+R0094,site_name_variant,據點寫成 高雄辦事處
+R0095,date_format,日期格式 dot
+R0103,date_format,日期格式 slash
+R0115,duplicate,與另一筆內容完全相同（重複自 R0097）
+R0116,duplicate,與另一筆內容完全相同（重複自 R0023）
+R0117,duplicate,與另一筆內容完全相同（重複自 R0111）
+,missing_month,台北總部 2025-02 差旅/高鐵 整筆缺漏
+,missing_month,台北總部 2025-11 差旅/高鐵 整筆缺漏
+,missing_month,高雄辦公室 2025-03 燃料/汽油 整筆缺漏

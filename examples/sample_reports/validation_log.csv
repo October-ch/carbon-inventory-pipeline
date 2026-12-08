@@ -1,0 +1,80 @@
+﻿log_id,record_id,rule_id,error_type,severity,action,detail,review_status
+1,R0006,N-DATE,date_format,info,auto_fixed,「2025.06」→ 2025-06-01,open
+2,R0009,N-DATE,date_format,info,auto_fixed,「114/09/01」→ 2025-09-01,open
+3,R0010,N-SITE,site_alias_normalized,info,auto_fixed,「Taichung WH」→ TXG（台中倉儲）,open
+4,R0012,N-UNIT,unit_mwh_convertible,info,auto_fixed,21.861 MWh → 21861.000 kWh,open
+5,R0021,N-SITE,site_alias_normalized,info,auto_fixed,「Taipei HQ」→ TPE（台北總部）,open
+6,R0027,N-DATE,date_format,info,auto_fixed,「2025/3/1」→ 2025-03-01,open
+7,R0031,N-DATE,date_format,info,auto_fixed,「2025/7/1」→ 2025-07-01,open
+8,R0032,N-SITE,site_alias_normalized,info,auto_fixed,「桃園工廠」→ TYN（桃園廠）,open
+9,R0038,N-UNIT,unit_mwh_convertible,info,auto_fixed,10.5 MWh → 10500.0 kWh,open
+10,R0040,N-SITE,site_alias_normalized,info,auto_fixed,「高雄辦事處」→ KHH（高雄辦公室）,open
+11,R0042,N-SITE,site_alias_normalized,info,auto_fixed,「Kaohsiung Office」→ KHH（高雄辦公室）,open
+12,R0042,N-UNIT,unit_mwh_convertible,info,auto_fixed,11.104 MWh → 11104.000 kWh,open
+13,R0043,N-DATE,date_format,info,auto_fixed,「114/07/01」→ 2025-07-01,open
+14,R0049,N-SITE,site_alias_normalized,info,auto_fixed,「Taichung WH」→ TXG（台中倉儲）,open
+15,R0052,N-DATE,date_format,info,auto_fixed,「2025/4/1」→ 2025-04-01,open
+16,R0055,N-SITE,site_alias_normalized,info,auto_fixed,「Taichung WH」→ TXG（台中倉儲）,open
+17,R0094,N-SITE,site_alias_normalized,info,auto_fixed,「高雄辦事處」→ KHH（高雄辦公室）,open
+18,R0095,N-DATE,date_format,info,auto_fixed,「2025.12」→ 2025-12-01,open
+19,R0103,N-DATE,date_format,info,auto_fixed,「2025/3/1」→ 2025-03-01,open
+20,R0115,R-DUP,duplicate,error,excluded,與 R0097 的據點、月份、項目、數量完全相同，保留 R0097,open
+21,R0116,R-DUP,duplicate,error,excluded,與 R0023 的據點、月份、項目、數量完全相同，保留 R0023,open
+22,R0117,R-DUP,duplicate,error,excluded,與 R0111 的據點、月份、項目、數量完全相同，保留 R0111,open
+23,R0062,R-MISSING,missing_value,error,excluded,數量空白,open
+24,R0001,R-NEG,negative_value,error,excluded,數量為負值：-21487.7,open
+25,R0013,R-MAG,unit_magnitude_suspect,error,excluded,32.296 kWh < 中位數 33057.55 / 100（TPE 外購電力），疑似單位錯誤，待覆核,open
+26,R0061,R-MAG,outlier,error,excluded,13510.0 L > 10 × 中位數 280.4（TPE 汽油）,open
+27,R0027,R-MAG,unit_magnitude_suspect,error,excluded,99.842 kWh < 中位數 113930.95 / 100（TYN 外購電力），疑似單位錯誤，待覆核,open
+28,R0076,R-MAG,outlier,error,excluded,24795.0 L > 10 × 中位數 456.85（TYN 柴油）,open
+29,,R-MONTH,missing_month,error,flagged,KHH 2025-03 燃料/汽油：原始資料無此月紀錄（S08）,open
+30,,R-MONTH,missing_month,error,flagged,TPE 2025-02 差旅/高鐵：原始資料無此月紀錄（S13）,open
+31,,R-MONTH,missing_month,error,flagged,TPE 2025-11 差旅/高鐵：原始資料無此月紀錄（S13）,open
+32,R0049,C-FACTOR,factor_missing,error,excluded,EF-DSL-MOB：柴油 2025 年低位熱值未填,open
+33,R0050,C-FACTOR,factor_missing,error,excluded,EF-DSL-MOB：柴油 2025 年低位熱值未填,open
+34,R0051,C-FACTOR,factor_missing,error,excluded,EF-DSL-MOB：柴油 2025 年低位熱值未填,open
+35,R0052,C-FACTOR,factor_missing,error,excluded,EF-DSL-MOB：柴油 2025 年低位熱值未填,open
+36,R0053,C-FACTOR,factor_missing,error,excluded,EF-DSL-MOB：柴油 2025 年低位熱值未填,open
+37,R0054,C-FACTOR,factor_missing,error,excluded,EF-DSL-MOB：柴油 2025 年低位熱值未填,open
+38,R0055,C-FACTOR,factor_missing,error,excluded,EF-DSL-MOB：柴油 2025 年低位熱值未填,open
+39,R0056,C-FACTOR,factor_missing,error,excluded,EF-DSL-MOB：柴油 2025 年低位熱值未填,open
+40,R0057,C-FACTOR,factor_missing,error,excluded,EF-DSL-MOB：柴油 2025 年低位熱值未填,open
+41,R0058,C-FACTOR,factor_missing,error,excluded,EF-DSL-MOB：柴油 2025 年低位熱值未填,open
+42,R0059,C-FACTOR,factor_missing,error,excluded,EF-DSL-MOB：柴油 2025 年低位熱值未填,open
+43,R0060,C-FACTOR,factor_missing,error,excluded,EF-DSL-MOB：柴油 2025 年低位熱值未填,open
+44,R0063,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+45,R0064,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+46,R0065,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+47,R0066,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+48,R0067,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+49,R0068,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+50,R0069,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+51,R0070,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+52,R0071,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+53,R0072,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+54,R0073,C-FACTOR,factor_missing,error,excluded,EF-DSL-STAT：柴油 2025 年低位熱值未填,open
+55,R0074,C-FACTOR,factor_missing,error,excluded,EF-DSL-STAT：柴油 2025 年低位熱值未填,open
+56,R0075,C-FACTOR,factor_missing,error,excluded,EF-DSL-STAT：柴油 2025 年低位熱值未填,open
+57,R0077,C-FACTOR,factor_missing,error,excluded,EF-DSL-STAT：柴油 2025 年低位熱值未填,open
+58,R0078,C-FACTOR,factor_missing,error,excluded,EF-DSL-STAT：柴油 2025 年低位熱值未填,open
+59,R0079,C-FACTOR,factor_missing,error,excluded,EF-DSL-STAT：柴油 2025 年低位熱值未填,open
+60,R0080,C-FACTOR,factor_missing,error,excluded,EF-DSL-STAT：柴油 2025 年低位熱值未填,open
+61,R0081,C-FACTOR,factor_missing,error,excluded,EF-DSL-STAT：柴油 2025 年低位熱值未填,open
+62,R0082,C-FACTOR,factor_missing,error,excluded,EF-DSL-STAT：柴油 2025 年低位熱值未填,open
+63,R0083,C-FACTOR,factor_missing,error,excluded,EF-DSL-STAT：柴油 2025 年低位熱值未填,open
+64,R0084,C-FACTOR,factor_missing,error,excluded,EF-DSL-STAT：柴油 2025 年低位熱值未填,open
+65,R0085,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+66,R0086,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+67,R0087,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+68,R0088,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+69,R0089,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+70,R0090,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+71,R0091,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+72,R0092,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+73,R0093,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+74,R0094,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+75,R0095,C-FACTOR,factor_missing,error,excluded,EF-GSL-MOB：車用汽油 2025 年低位熱值未填,open
+76,R0103,C-FACTOR,factor_missing,error,excluded,EF-AIR：係數值空白（pending）,open
+77,R0107,C-FACTOR,factor_missing,error,excluded,EF-AIR：係數值空白（pending）,open
+78,R0111,C-FACTOR,factor_missing,error,excluded,EF-AIR：係數值空白（pending）,open
+79,R0113,C-FACTOR,factor_missing,error,excluded,EF-AIR：係數值空白（pending）,open

@@ -1,0 +1,28 @@
+factor_id,gas,ef_value,ef_unit,activity_unit,source_org,source_doc,data_year,announce_year,version,factor_basis,status,note,is_active
+EF-ELE-114,CO2e,0.466,kgCO2e/kWh,kWh,經濟部能源署,114年度產業電力排碳係數,2025,,114年度,電力排碳係數,pending,使用者尚未到官方公告核對；另有公用售電業整體數字 0.467,1
+EF-ELE-114,CO2e,0.467,kgCO2e/kWh,kWh,TEST_ONLY,TEST_ONLY_DUMMY_VERSION_NOT_FOR_PRODUCTION,2025,,TEST_ALT_0467,測試用替代版本,TEST_ONLY,TEST_ONLY 替代電力係數版本供版本覆寫與比較測試,0
+EF-GSL-STAT,CO2,69300,kg/TJ,TJ,環境部,環部授氣字第1139101231號「溫室氣體排放係數」附表一,,2024,113年2月5日公告,低位熱值,verified,車用汽油－固定燃燒源,1
+EF-GSL-STAT,CH4,3,kg/TJ,TJ,環境部,環部授氣字第1139101231號「溫室氣體排放係數」附表一,,2024,113年2月5日公告,低位熱值,verified,車用汽油－固定燃燒源,1
+EF-GSL-STAT,N2O,0.6,kg/TJ,TJ,環境部,環部授氣字第1139101231號「溫室氣體排放係數」附表一,,2024,113年2月5日公告,低位熱值,verified,車用汽油－固定燃燒源,1
+EF-DSL-STAT,CO2,74100,kg/TJ,TJ,環境部,環部授氣字第1139101231號「溫室氣體排放係數」附表一,,2024,113年2月5日公告,低位熱值,verified,柴油－固定燃燒源,1
+EF-DSL-STAT,CH4,3,kg/TJ,TJ,環境部,環部授氣字第1139101231號「溫室氣體排放係數」附表一,,2024,113年2月5日公告,低位熱值,verified,柴油－固定燃燒源,1
+EF-DSL-STAT,N2O,0.6,kg/TJ,TJ,環境部,環部授氣字第1139101231號「溫室氣體排放係數」附表一,,2024,113年2月5日公告,低位熱值,verified,柴油－固定燃燒源,1
+EF-DSL-MOB,CO2,74100,kg/TJ,TJ,環境部,環部授氣字第1139101231號「溫室氣體排放係數」附表一,,2024,113年2月5日公告,低位熱值,verified,柴油－移動燃燒源,1
+EF-DSL-MOB,CH4,3.9,kg/TJ,TJ,環境部,環部授氣字第1139101231號「溫室氣體排放係數」附表一,,2024,113年2月5日公告,低位熱值,verified,柴油－移動燃燒源,1
+EF-DSL-MOB,N2O,3.9,kg/TJ,TJ,環境部,環部授氣字第1139101231號「溫室氣體排放係數」附表一,,2024,113年2月5日公告,低位熱值,verified,柴油－移動燃燒源,1
+EF-GSL-MOB,CO2,69300,kg/TJ,TJ,環境部,環部授氣字第1139101231號「溫室氣體排放係數」附表一,,2024,113年2月5日公告,低位熱值,verified,車用汽油－移動燃燒源,1
+EF-GSL-MOB,CH4,3.8,kg/TJ,TJ,環境部,環部授氣字第1139101231號「溫室氣體排放係數」附表一,,2024,113年2月5日公告,低位熱值,assumption,預設採「1995 年後低里程輕型車輛」；實際車輛技術待使用者確認,1
+EF-GSL-MOB,N2O,5.7,kg/TJ,TJ,環境部,環部授氣字第1139101231號「溫室氣體排放係數」附表一,,2024,113年2月5日公告,低位熱值,assumption,預設採「1995 年後低里程輕型車輛」；實際車輛技術待使用者確認,1
+EF-GSL-MOB,CO2,69300,kg/TJ,TJ,TEST_ONLY,TEST_ONLY_DUMMY_VERSION_NOT_FOR_PRODUCTION,,2024,TEST_GSL_V2,低位熱值,TEST_ONLY,TEST_ONLY 多氣體替代版本測試,0
+EF-GSL-MOB,CH4,25,kg/TJ,TJ,TEST_ONLY,TEST_ONLY_DUMMY_VERSION_NOT_FOR_PRODUCTION,,2024,TEST_GSL_V2,低位熱值,TEST_ONLY,TEST_ONLY 多氣體替代版本測試,0
+EF-GSL-MOB,N2O,8.0,kg/TJ,TJ,TEST_ONLY,TEST_ONLY_DUMMY_VERSION_NOT_FOR_PRODUCTION,,2024,TEST_GSL_V2,低位熱值,TEST_ONLY,TEST_ONLY 多氣體替代版本測試,0
+EF-GSL-MOB-UNC,CO2,69300,kg/TJ,TJ,環境部,環部授氣字第1139101231號「溫室氣體排放係數」附表一,,2024,113年2月5日公告,低位熱值,verified,備選：車用汽油移動源－未控制（預設未使用）,1
+EF-GSL-MOB-UNC,CH4,33,kg/TJ,TJ,環境部,環部授氣字第1139101231號「溫室氣體排放係數」附表一,,2024,113年2月5日公告,低位熱值,verified,備選：車用汽油移動源－未控制（預設未使用）,1
+EF-GSL-MOB-UNC,N2O,3.2,kg/TJ,TJ,環境部,環部授氣字第1139101231號「溫室氣體排放係數」附表一,,2024,113年2月5日公告,低位熱值,verified,備選：車用汽油移動源－未控制（預設未使用）,1
+EF-GSL-MOB-OXC,CO2,69300,kg/TJ,TJ,環境部,環部授氣字第1139101231號「溫室氣體排放係數」附表一,,2024,113年2月5日公告,低位熱值,verified,備選：車用汽油移動源－氧化觸媒（預設未使用）,1
+EF-GSL-MOB-OXC,CH4,25,kg/TJ,TJ,環境部,環部授氣字第1139101231號「溫室氣體排放係數」附表一,,2024,113年2月5日公告,低位熱值,verified,備選：車用汽油移動源－氧化觸媒（預設未使用）,1
+EF-GSL-MOB-OXC,N2O,8.0,kg/TJ,TJ,環境部,環部授氣字第1139101231號「溫室氣體排放係數」附表一,,2024,113年2月5日公告,低位熱值,verified,備選：車用汽油移動源－氧化觸媒（預設未使用）,1
+EF-R410A,CO2e,1923.5,kgCO2e/kg,kg,環境部,環部授氣字第1139101231號附表四（IPCC AR5）推導,,2024,113年2月5日公告,推導,assumption,公告未直接列出 R-410A；假設 HFC-32／HFC-125 各 50% 質量：0.5×677＋0.5×3170；補充量視為逸散量（質量平衡法）,1
+EF-HSR,CO2e,0.034,kgCO2e/pkm,pkm,環境部,產品碳足跡資訊網－碳足跡排放係數資料庫,,2018,2018年公告,產品碳足跡,assumption,資料庫未標示單位，假設為 kgCO2e/pkm；產品碳足跡係數不等同組織型排放係數,1
+EF-HSR,CO2e,0.050,kgCO2e/trip,trip,TEST_ONLY,TEST_ONLY_DUMMY_UNIT_DIFF,,2025,TEST_UNIT_TRIP,測試用不同單位版本,TEST_ONLY,TEST_ONLY 單位與活動單位不同供不可直接比較測試,0
+EF-AIR,CO2e,,kgCO2e/pkm,pkm,,,,,,,pending,尚無係數：不得使用任何數字，待使用者提供官方來源,1

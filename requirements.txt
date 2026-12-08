@@ -1,0 +1,8 @@
+# 碳盤查資料管線與互動報告工作台 — 整合相依套件
+# （管線計算本體僅使用 Python 標準庫；以下供 Streamlit 工作台、Excel 對帳、簡報更新與自動化測試使用）
+streamlit==1.50.0
+PyMuPDF==1.26.5
+openpyxl==3.1.5
+pandas==3.1.2
+pytest==9.2.0
+python-pptx==1.0.2
