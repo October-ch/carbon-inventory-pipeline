@@ -44,36 +44,48 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-### 2. 執行管線、測試與工作台
+### 2. 啟動 Streamlit 工作台
 
-在專案根目錄執行下列指令。工作台會持續占用終端機，所以請最後啟動。
+在專案根目錄執行：
 
 ```powershell
-.\.venv\Scripts\python.exe -m pipeline.run --raw data/sim_raw/activity_raw.csv --db reports/pipeline.db --out reports/
-.\.venv\Scripts\python.exe -m pytest -q
 .\.venv\Scripts\python.exe -m streamlit run app/streamlit_app.py --server.address 127.0.0.1 --server.port 8501
 ```
 
-管線產物會寫入 `reports/`。工作台啟動後，開啟 [Streamlit 工作台](http://127.0.0.1:8501)。
+保持終端機開啟，並在瀏覽器開啟 [Streamlit 工作台](http://127.0.0.1:8501)。
 
-### 3. 進階 CLI 指令（人工覆核與係數版本影響比較）
+### 3. 從模擬資料產出底稿與報告
+
+1. 切到 **資料模擬練習**，點 **執行資料管線**。系統會讀取內附的活動數據 CSV，執行資料檢核、排放量計算與對帳。
+2. 查看執行狀態、入帳與排除筆數、缺少係數筆數，以及各 Scope 的對帳結果。
+3. 點 **載入至底稿與報告**，再切到 **底稿與報告連動**。點報告中的藍色數字可追溯到底稿來源。
+
+---
+
+## 命令列操作與測試
+
+### 執行資料管線
+
+以下指令會將 SQLite 資料庫、報表與 Excel 對帳活頁簿寫入 `reports/`。
 
 ```powershell
-# 套用人工覆核決策示範檔與指定電力係數版本執行管線
+.\.venv\Scripts\python.exe -m pipeline.run --raw data/sim_raw/activity_raw.csv --db reports/pipeline.db --out reports/
+```
+
+### 執行自動化測試
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest -q
+```
+
+### 套用人工覆核決策範例
+
+```powershell
 .\.venv\Scripts\python.exe -m pipeline.run `
   --raw data/sim_raw/activity_raw.csv `
   --db reports/pipeline.db `
   --out reports/ `
   --review config/review_decisions.example.csv
-
-# 比較同一排放係數在不同版本下的各 Scope 排放差異（固定以舊版為比較基準）
-.\.venv\Scripts\python.exe -m pipeline.compare_factors `
-  --raw data/sim_raw/activity_raw.csv `
-  --config-dir config/ `
-  --factor EF-GSL-MOB `
-  --old 113年2月5日公告 `
-  --new 113年2月5日公告 `
-  --out reports/
 ```
 
 ---
