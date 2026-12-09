@@ -44,18 +44,17 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-### 2. 一鍵執行（`run_demo.ps1`）
+### 2. 執行管線、測試與工作台
+
+在專案根目錄執行下列指令。工作台會持續占用終端機，所以請最後啟動。
 
 ```powershell
-# 執行完整資料管線（產出資料庫、報表與 Excel 對帳活頁簿至 reports/）
-.\run_demo.ps1 pipeline
-
-# 啟動 Streamlit 互動式底稿與報告工作台（http://127.0.0.1:8501）
-.\run_demo.ps1 app
-
-# 執行全部 75 項自動化測試
-.\run_demo.ps1 test
+.\.venv\Scripts\python.exe -m pipeline.run --raw data/sim_raw/activity_raw.csv --db reports/pipeline.db --out reports/
+.\.venv\Scripts\python.exe -m pytest -q
+.\.venv\Scripts\python.exe -m streamlit run app/streamlit_app.py --server.address 127.0.0.1 --server.port 8501
 ```
+
+管線產物會寫入 `reports/`。工作台啟動後，開啟 [Streamlit 工作台](http://127.0.0.1:8501)。
 
 ### 3. 進階 CLI 指令（人工覆核與係數版本影響比較）
 
